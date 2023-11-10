@@ -29,3 +29,46 @@ El proyecto "AppCentral" es una aplicación móvil que proporciona acceso a cinc
 Para acceder a cualquiera de las pantallas mencionadas anteriormente, los usuarios deben abrir la aplicación y navegar a través del menú principal. Cada pantalla ofrece una funcionalidad única y proporciona una experiencia diferente a los usuarios.
 
 ¡Disfruta de la diversidad de características que ofrece "AppCentral"!
+
+
+
+## Instalación
+
+1. Clona este repositorio:
+
+   ```bash
+   git clone https://tu-repositorio.git
+
+
+2. Instala las dependencias:
+   ```bash
+   npm install
+
+3. Configura Firebase: Configura tu proyecto en Firebase y establece las credenciales en la aplicación para habilitar la autenticación y el almacenamiento de datos.
+
+4. Inicia la aplicación:
+   ```bash
+   npm start
+
+## Tecnologías Utilizadas
+React Native: Para el desarrollo de la interfaz de usuario de la aplicación móvil.
+Firebase: Para la autenticación de usuarios y el almacenamiento de datos.
+Base de Datos Firestore: Para almacenar los datos de elecciones, votos, partidos y candidatos.
+Otros módulos de React Native: Para la navegación, estilos y funcionalidades adicionales.
+Contribución
+Si deseas contribuir a este proyecto, sigue estos pasos:
+
+## Haz un fork del repositorio.
+1. Crea una rama para tus cambios: 
+
+   ```bash
+   git checkout -b feature/nueva-funcionalidad.
+
+2. Realiza tus cambios y asegúrate de que los tests pasen.
+3. Haz un push de tus cambios: 
+
+   ```bash
+   git push origin feature/nueva-funcionalidad.
+
+4. Crea un pull request en el repositorio original.
+
