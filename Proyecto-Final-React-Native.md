@@ -41,8 +41,12 @@ Contribución
 Si deseas contribuir a este proyecto, sigue estos pasos:
 
 ## Haz un fork del repositorio.
-Crea una rama para tus cambios: git checkout -b feature/nueva-funcionalidad.
+Crea una rama para tus cambios: 
+   ```bash
+   git checkout -b feature/nueva-funcionalidad.
 Realiza tus cambios y asegúrate de que los tests pasen.
-Haz un push de tus cambios: git push origin feature/nueva-funcionalidad.
+Haz un push de tus cambios: 
+   ```bash
+   git push origin feature/nueva-funcionalidad.
 Crea un pull request en el repositorio original.
 
